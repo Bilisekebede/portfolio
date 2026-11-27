@@ -18,7 +18,7 @@
     <header>
         <h1>Bilise Kebede</h1>
         <img src="images/profile.jpg" alt="Portrait of Bilise Kebede smiling" title="Bilise Kebede" width="200" height="200">
-        <p>Software Engineering student and aspiring web developer.</p>
+        <p class="tagline">Software Engineering student and aspiring web developer.</p>
         <nav>
             <a href="#about">About</a> | 
             <a href="#skills">Skills</a> | 
@@ -84,20 +84,25 @@
         <track src="media/project-demo.vtt" kind="subtitles" srclang="en" label="English">
         Your browser does not support the video tag.
     </video>
+    <article class="card">
     <h3>Simple Calculator</h3>
     <img src="images/project-calculator.png" alt="Screenshot of the calculator showing 12 + 30 = 42" width="400" height="250">
     <p>A calculator that adds, subtracts, multiplies and divides.</p>
     <p><a href="projects.html">See all my projects →</a></p>
-    
+    </article>
+    <article class="card">
     <h3>Library Management System</h3>
     <img src="images/project-library.png" alt="Screenshot of Library Management System console menu" width="400" height="250">
     <p>A console program for borrowing and returning books.</p>
+    </article>
     <hr>
+    <article class="card">
     <h3>My First Program</h3>
     <p>The first thing I wrote in Python was <code>print("Hello, World!")</code>. Later I wrote this loop:</p>
     <pre><code>for i in range(3):
     print("Hello", i)
 </code></pre>
+</article>
     <hr>
     
     <h2 id="education">Education</h2>
@@ -173,7 +178,8 @@
         <label for="message">Your Message:</label><br>
         <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
 
-        <button type="submit">Send Message</button>
+        <button type="submit" id="send-btn" class="btn">Send Message</button>
+        <button type="reset" class="btn btn-secondary">Clear</button>
     </form>
     <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
     <p>Email: <a href="mailto:bilisekebede0203@gmail.com">bilisekebede0203@gmail.com</a></p>
